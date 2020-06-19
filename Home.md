@@ -4,7 +4,7 @@
 ## Estudiantes:
 
 * Armando Fallas.
-* Brayan Alfaro. 
+* Bryan Alfaro. 
 * Juan Solis.
 * Leonardo Guillen
 

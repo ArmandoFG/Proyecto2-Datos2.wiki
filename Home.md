@@ -3,10 +3,10 @@
 
 ## Estudiantes:
 
--Armando Fallas.
--Brayan Alfaro. 
--Juan Solis.
--Leonardo Guillen
+* Armando Fallas.
+* Brayan Alfaro. 
+* Juan Solis.
+* Leonardo Guillen
 
 
 

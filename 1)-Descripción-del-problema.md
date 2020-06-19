@@ -15,7 +15,7 @@ backtracking.
 
 ## Objetivos Específicos
 
-➔ Implementar algoritmos genéticos, pathfinding y backtracking en el lenguaje de programación C++.
-➔ Implementar un diseño OOP en el lenguaje de programación C++.
-➔ Implementar patrones de diseño en el lenguaje de programación C++.
-➔ Diseñar una aplicación que se conecte un servidor.
+* Implementar algoritmos genéticos, pathfinding y backtracking en el lenguaje de programación C++.
+* Implementar un diseño OOP en el lenguaje de programación C++.
+* Implementar patrones de diseño en el lenguaje de programación C++.
+* Diseñar una aplicación que se conecte un servidor.

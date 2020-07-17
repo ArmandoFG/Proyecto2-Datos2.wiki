@@ -7,4 +7,4 @@ Este algoritmo se encarga de crear una vista lineal al chuchu, en el cual tendr�
 Al algoritmo se le debe pasar la matriz del nivel, las coordenadas de la posición del chuchu, después se genera al azar hacia cual dirección  
 
 
-![](https://drive.google.com/drive/folders/1uteZEYU5d_SYAVYuefVeSgEhNvAvfsSO)
+![](https://drive.google.com/file/d/1whpQVHWIX425Ss1s-sTPeOLM8QlTw66Q/view?usp=sharing)

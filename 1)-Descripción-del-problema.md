@@ -20,5 +20,4 @@ backtracking.
 * Implementar patrones de diseño en el lenguaje de programación C++.
 * Diseñar una aplicación que se conecte un servidor.
 
-
-![](https://res.cloudinary.com/dh6x2xkwh/image/upload/v1594965863/SpiritTower_ihgz5n.png)
+![](https://drive.google.com/drive/folders/18VxoYbcEWQ8tx3jnt2lWyrazk_g7g19R)

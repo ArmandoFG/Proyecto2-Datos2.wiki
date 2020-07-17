@@ -22,5 +22,10 @@ Para el inicio de cada nivel se da una selección de los individuos para el cruc
 
 ![genetico4](https://user-images.githubusercontent.com/48070900/87756733-b0177200-c7c6-11ea-9cc5-6d4f2f6fa627.png)
 
+En el cruce se toma al azar cuantos genes va a heredar el hijo del padre y la madre, tambien al azar se toma si tendra mutacion o no y se ingresará al individuo en la nueva población.
+
+![genetico7](https://user-images.githubusercontent.com/48070900/87756973-10a6af00-c7c7-11ea-8567-20e52d2023f7.png)
+![genetico8](https://user-images.githubusercontent.com/48070900/87757013-24521580-c7c7-11ea-9ede-a4c38806cc8d.png)
+![genetico9](https://user-images.githubusercontent.com/48070900/87757029-2d42e700-c7c7-11ea-8121-10f1ff26c1ee.png)
 
 

@@ -4,4 +4,6 @@
 
 3. La forma de sustraer un mapa creado gráficamente a una matriz de 1 y 0 mejoraron mi desarrollo en la compresión de como funcionan los distintos algoritmos de búsquedas.
 
-4. Este proyecto contribuyó en mi desarrollo y aprendizaje sobre algoritmos debido a que no conocía en este caso el algoritmo genético y de como se puede aumentar la dificultad en un video juego  
+4. Este proyecto contribuyó en mi desarrollo y aprendizaje sobre algoritmos debido a que no conocía en este caso el algoritmo genético y de como se puede aumentar la dificultad en un video juego 
+
+5. Este proyecto me deja muy satisfecho ya que era una meta personal lograr crear un video juego, y en el camino por alcanzarlo se lograron varios objetivos y obtuve nuevos conocimientos, como por  ejemplo el aprender un nuevo lenguaje C# , luego el aprender a usar unity es importante ya que es una de las principales herramientas para el desarrollo de video juegos , también logre conocer un poco más sobre el uso de los archivos Json lo cual no lo dominaba bien  y los algoritmos implementados nos abrieron la mente al saber que los podemos implementar de tantas maneras que nos ayudaran a resolver de manera más sencilla cualquier problema al que se puedan adaptar.

@@ -1,6 +1,6 @@
 Para el desarrollo del juego fue necesario implementar 5 algoritmos para los movimientos, evolución y vista de los enemigos. De los 5 algoritmos solo el algoritmo genético no trabaja usando la matriz, los demás algoritmos usan 5 diferentes matrices ya que cada una corresponde a cada nivel del juego, en el cual el 0 corresponde a las rutas y 1 corresponde a los muros.
 
-# Algoritmo Bresemham
+# Algoritmo Bresenham
 
 Este algoritmo se encarga de crear una vista lineal al chuchu, en el cual tendrá 6 distintas direcciones que se escogen al azar, en el cual la vista tiene un limite de tamaño en el cual solo puede abarcar 5 posiciones dentro de la matriz o ya sea el caso en el que encuentre un muro en su vista.
 
@@ -11,5 +11,16 @@ Al algoritmo se le debe pasar la matriz del nivel, las coordenadas de la posici�
 Despues de analizar hacia cual dirección debe ser la vista se analiza si la siguiente celda de la matriz es un 0 y que no se pase de los limites de la matriz, si estas condiciones se cumplen la vista del chuchu aumentará en linea recta hasta que algunas de estas dos condiciones sean cumplidas, ya sea que el limite de la vista llegue a 4 o se encuentre un muro o margen de la matriz.
 
 ![2](https://user-images.githubusercontent.com/48070900/87755933-3337c880-c7c5-11ea-96ee-eee527678f00.png)
+
+# Algoritmo Genetico
+
+Este algoritmo crea una población inicial para los espectros, debido a que por cada nivel hay un máximo de 3 espectros la población inicial será de 3, cada espectro tendra 4 genes los cuales surgen al azar.
+
+![genetico1](https://user-images.githubusercontent.com/48070900/87756327-f7e9c980-c7c5-11ea-961d-d718da61335b.png)
+
+Para el inicio de cada nivel se da una selección de los individuos para el cruce, en este caso ya que la poblacion es de 3 individuos se escogen dos para el cruce y el otro se elimina para ingresar al nuevo, para cada uno se calcula el fitness sumando los valores de cada gen y los dos con el mejor fitness son elegidos para el cruce.
+
+![genetico4](https://user-images.githubusercontent.com/48070900/87756733-b0177200-c7c6-11ea-9cc5-6d4f2f6fa627.png)
+
 
 

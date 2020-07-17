@@ -4,6 +4,12 @@ Para el desarrollo del juego fue necesario implementar 5 algoritmos para los mov
 
 Este algoritmo se encarga de crear una vista lineal al chuchu, en el cual tendrá 6 distintas direcciones que se escogen al azar, en el cual la vista tiene un limite de tamaño en el cual solo puede abarcar 5 posiciones dentro de la matriz o ya sea el caso en el que encuentre un muro en su vista.
 
-Al algoritmo se le debe pasar la matriz del nivel, las coordenadas de la posición del chuchu, después se genera al azar hacia cual dirección  
+Al algoritmo se le debe pasar la matriz del nivel, las coordenadas de la posición del chuchu, después se genera al azar hacia cual dirección debe ir dirigida la vista del chuchu. 
 
 ![3](https://user-images.githubusercontent.com/48070900/87755567-72b1e500-c7c4-11ea-8ea5-d75ec160897c.png)
+
+Despues de analizar hacia cual dirección debe ser la vista se analiza si la siguiente celda de la matriz es un 0 y que no se pase de los limites de la matriz, si estas condiciones se cumplen la vista del chuchu aumentará en linea recta hasta que algunas de estas dos condiciones sean cumplidas, ya sea que el limite de la vista llegue a 4 o se encuentre un muro o margen de la matriz.
+
+![2](https://user-images.githubusercontent.com/48070900/87755933-3337c880-c7c5-11ea-96ee-eee527678f00.png)
+
+

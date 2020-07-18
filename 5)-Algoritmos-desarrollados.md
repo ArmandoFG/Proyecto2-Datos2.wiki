@@ -44,7 +44,7 @@ Vuelve a comprobar los muros y los bordes del mapa, ademas comprueba que la ruta
 
 ![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
 
-# A*
+# Algoritmo A*
 
 El algoritmo de A* es un algoritmo de pathfinding, siendo este uno de los más eficaces en la actualidad. Dicho algoritmo busca aproximar cuales son los puntos más prometedores para explorar mediante el uso de una heúristica ideal, que toma en cuenta el valor mínimo conocido para llegar a un punto y algún valor mínimo teórico para llegar hasta el punto final. 
 
@@ -69,4 +69,18 @@ Se busca en el vecindario del este mismo nodo, y se agregan a la lista de nodos 
 Se evalúa la distancia del nodo actual al objetivo, y si son vecinos se guarda el camino que se ha seguido en una lista y el método termina su ejecución.
 
 ![A5](https://user-images.githubusercontent.com/16198077/87841849-ac86f800-c865-11ea-8963-0a4666ef71f1.png)
+
+# Algoritmo Breadcumbing 
+
+El algoritmo de Breadcumbing es un algoritmo de pathfinding usualmente usado en juegos. Su traducción a español corresponde a algo similar a  ¨Seguir migajas¨, bajo la idea de que el jugador va dejando migajas que los espectros siguen. Por lo cual, el algoritmo consiste en guardar los puntos visitados por el jugador y su orden, para que los enemigos sigan este camino y lo persigan.
+
+El algoritmo se ejecuta de la siguiente manera, tomando en cuenta que el jugador actualiza su historial de posiciones en una lista:
+
+1. Se analiza si la posición actual del espectro ha sido visitada por el jugador, en caso de que sea así se actualiza el valor de la última posición alcanzada por el espectro:
+
+![Br1](https://user-images.githubusercontent.com/16198077/87842099-1b188580-c867-11ea-9094-2ba873de86b7.png)
+
+2. Luego, se le asigna la siguiente posición en la que estuvo el jugador al espectro, si el espectro está en la última posición se mantiene igual:
+
+![Br2](https://user-images.githubusercontent.com/16198077/87842100-1c49b280-c867-11ea-8db4-73e3c87a7740.png)
 

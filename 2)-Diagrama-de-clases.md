@@ -1,1 +1,1 @@
-![Captura](https://user-images.githubusercontent.com/48890546/87840686-3b901200-c85e-11ea-9b51-27817ce5d152.PNG)
+![Captura](https://app.lucidchart.com/publicSegments/view/e388eeef-07eb-4168-be29-1d71c6fe2b92/image.png)

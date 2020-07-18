@@ -1,1 +1,1 @@
-INSERTAR DIAGRAMA
+![Captura](https://user-images.githubusercontent.com/48890546/87840686-3b901200-c85e-11ea-9b51-27817ce5d152.PNG)

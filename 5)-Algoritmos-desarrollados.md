@@ -45,7 +45,6 @@ Vuelve a comprobar los muros y los bordes del mapa, ademas comprueba que la ruta
 ![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
 
 
-![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
 
 
 

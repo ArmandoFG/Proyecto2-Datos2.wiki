@@ -28,4 +28,25 @@ En el cruce se toma al azar cuantos genes va a heredar el hijo del padre y la ma
 ![genetico8](https://user-images.githubusercontent.com/48070900/87757013-24521580-c7c7-11ea-9ede-a4c38806cc8d.png)
 ![genetico9](https://user-images.githubusercontent.com/48070900/87757029-2d42e700-c7c7-11ea-8121-10f1ff26c1ee.png)
 
+# Backtracking
+
+El algoritmo de backtracking es un algoritmo de programación de búsqueda a través de todas las posibles soluciones, en la solución del proyecto fue utilizado para que los espectros se devuelvan a sus respectivas rutas de patrullaje, esto se hace mediante una matriz donde el 2, 3 y 4 representan cada una de las rutas de los distintos espectros.
+
+Primero comprueba que aun no ha llegado a la ruta de patrullaje y de que no haya muros, si estas dos condiciones no se cumplen continua avanzando.
+
+![1](https://user-images.githubusercontent.com/48070900/87841144-798e3580-c860-11ea-93a6-6a6c07dccb02.PNG)
+
+El algoritmo almacena en una lista las posiciones en (x,y) por donde ya ha pasado para así evitar pasar por las mismas rutas anteriores.
+
+![2](https://user-images.githubusercontent.com/48070900/87841175-b4906900-c860-11ea-8d1a-c9ad11bc1c18.PNG)
+
+Vuelve a comprobar los muros y los bordes del mapa, ademas comprueba que la ruta no sea repetida, si todo es correcto desmarca todas las marcas realizadas en este paso debido a que no hubo problemas.
+
+![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
+
+
+![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
+
+
+
 

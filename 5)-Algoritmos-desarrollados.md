@@ -44,8 +44,29 @@ Vuelve a comprobar los muros y los bordes del mapa, ademas comprueba que la ruta
 
 ![3](https://user-images.githubusercontent.com/48070900/87841202-e0abea00-c860-11ea-9ee2-1b884097c5b0.PNG)
 
+# A*
 
+El algoritmo de A* es un algoritmo de pathfinding, siendo este uno de los más eficaces en la actualidad. Dicho algoritmo busca aproximar cuales son los puntos más prometedores para explorar mediante el uso de una heúristica ideal, que toma en cuenta el valor mínimo conocido para llegar a un punto y algún valor mínimo teórico para llegar hasta el punto final. 
 
+El primer paso corresponde a agregar el primer nodo a una lista de nodos abiertos
 
+![A1](https://user-images.githubusercontent.com/16198077/87841703-8876e700-c864-11ea-8910-1028e47f3509.png)
 
+Mientras que la lista de nodos abiertos no sea nula se realiza lo siguiente:
+
+Se encuentra el nodo con la mejor heurística en la lista de nodos abierto:
+
+![A2](https://user-images.githubusercontent.com/16198077/87841704-890f7d80-c864-11ea-9a43-4fec780f6c78.png)
+
+Se agrega dicho nodo a la lista de nodos cerrados, y se elimina de la lista de nodos abiertos: 
+
+![A3](https://user-images.githubusercontent.com/16198077/87841820-75184b80-c865-11ea-8860-add674f81bc4.png)
+
+Se busca en el vecindario del este mismo nodo, y se agregan a la lista de nodos abiertos los que no estén en ninguna de las listas
+
+![A4](https://user-images.githubusercontent.com/16198077/87841857-b6106000-c865-11ea-8d40-491a0f5bb1c6.png)
+
+Se evalúa la distancia del nodo actual al objetivo, y si son vecinos se guarda el camino que se ha seguido en una lista y el método termina su ejecución.
+
+![A5](https://user-images.githubusercontent.com/16198077/87841849-ac86f800-c865-11ea-8963-0a4666ef71f1.png)
 
